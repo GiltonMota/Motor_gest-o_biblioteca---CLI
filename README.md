@@ -26,13 +26,13 @@ MotorGestaoBiblioteca/
 ```
 
 ## ▶️ Como Executar o Projeto
-1. Certifique-se de ter o [.NET SDK](https://microsoft.com) instalado.
+1. Certifique-se de ter o [.NET SDK](https://dotnet.microsoft.com/pt-br/download/visual-studio-sdks) instalado.
 2. Clone o repositório:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/GiltonMota/Motor_gest-o_biblioteca---CLI
    ```
 3. Acesse a pasta do projeto e execute:
    ```bash
-   cd MotorGestaoBiblioteca
+   cd Motor_gestão_biblioteca - CLI
    dotnet run
    ```
