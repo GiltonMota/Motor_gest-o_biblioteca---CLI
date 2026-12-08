@@ -20,9 +20,11 @@ Sistema de linha de comando (Console Application) desenvolvido em C# e .NET para
 ## 🏗️ Arquitetura e Organização
 ```text
 MotorGestaoBiblioteca/
-├── Models/       # Entidades de domínio (Livro, Usuario, Emprestimo)
-├── Services/     # Regras de negócio e controle de operações
-└── Program.cs    # Ponto de entrada e menu interativo do console
+├── CLI/          # Menus, captura de entradas e exibição no console
+├── Domain/       # Entidades, enums e contratos do negócio
+├── Repositories/ # Persistência e consulta dos dados (em memória/arquivo)
+├── Services/     # Regras de negócio e orquestração de operações
+└── Program.cs    # Ponto de entrada e configuração das dependências
 ```
 
 ## ▶️ Como Executar o Projeto
