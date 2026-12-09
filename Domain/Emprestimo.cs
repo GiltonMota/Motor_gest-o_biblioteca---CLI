@@ -4,6 +4,7 @@ public class Emprestimo
 {
     public string LivroIsbn {get; private set;} = string.Empty;
     public int LeitorMatricula{get; private set;}
+    
     public DateTime DataEmprestimo{get; private set;} = DateTime.Now;
     public DateTime DataPrevistaDevolucao{get; private set;} 
     public DateTime? DataDevolucaoReal {get; private set;}
@@ -26,6 +27,8 @@ public class Emprestimo
         LeitorMatricula = leitorMatricula;
         DataEmprestimo = DateTime.Now;
         DataPrevistaDevolucao = DataEmprestimo.AddDays(diasPrazo);
+
+        
     }
 
     public void FinalizarDevolucao()

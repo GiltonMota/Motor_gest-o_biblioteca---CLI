@@ -25,7 +25,7 @@ public class Livro
     public void ReservarExemplar()
     {
         if(QuantidadeTotal <= 0)
-        throw new InvalidOperationException($"Não há exemeplares disponíveis para o livro '{Titulo}'.");
+        throw new InvalidOperationException($"Não há exemplares disponíveis para o livro '{Titulo}'.");
 
         QuantidadeTotal--;
     }
