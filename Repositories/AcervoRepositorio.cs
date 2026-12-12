@@ -5,7 +5,6 @@ namespace Motor_gestao_biblioteca.Repositories;
 public class AcervoRepositorio
 {
     private readonly List<Livro> _livros = new();
-    private readonly List<Leitor> Leitor = new();
     public void Adicionar(Livro livro)
     {
         if(livro is null)
@@ -26,5 +25,31 @@ public class AcervoRepositorio
             return livro;
         }
         return null;
+    }
+     private readonly List<Leitor> _leitor = new();
+     public void AdicionarLeitor(Leitor leitor)
+    {
+        if (leitor is null)
+        
+        throw new ArgumentNullException(nameof(leitor),"Os dados do leitor não podem estar vazios");
+            
+        _leitor.Add(leitor);
+        
+    }
+    public Leitor? BuscarPorMatricula(string matricula)
+    {
+        if (string.IsNullOrWhiteSpace(matricula))
+            return null;
+
+        string matriculaBusca = matricula.Trim();
+
+        foreach (var leitor in _leitor)
+        {
+            if (leitor.Matricula.Trim().Equals(matriculaBusca, StringComparison.OrdinalIgnoreCase))
+                return leitor;
+        }
+
+        return null;
+        
     }
 }

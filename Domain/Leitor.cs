@@ -2,7 +2,7 @@ namespace Motor_gestao_biblioteca.Domain;
 
 public class Leitor
 {
-    public int Matricula{get; set;}
+    public string Matricula{get; private set;} = string.Empty;
     public string Nome{get; set;} = string.Empty;
     public string Email{get; set;} = string.Empty;
     public int TotalEmprestimo{get; private set;}
@@ -10,7 +10,7 @@ public class Leitor
     public int EmprestimosAtivos => TotalEmprestimo++;
    
 
- public Leitor(int matricula, string nome, string email, int totalEmprestimo = 0)
+ public Leitor(string matricula, string nome, string email, int totalEmprestimo = 0)
     {
         Matricula = matricula;
         Nome = nome;
